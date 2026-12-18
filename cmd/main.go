@@ -2,11 +2,15 @@ package main
 
 import (
 	"fmt"
+
+	"context"
+
 	"github.com/Ivan-Kats/auth-service/internal/repository/mock"
 	"github.com/Ivan-Kats/auth-service/internal/usecase"
 )
 
 func main() {
+	ctx := context.Background()
 	userRepo := mock.NewUserRepoMock()
 	authUC := usecase.NewAuthUsecase(userRepo)
 

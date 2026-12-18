@@ -1,8 +1,9 @@
 package mock
 
 import (
-	"auth-service/internal/usecase/deps"
 	"fmt"
+
+	"github.com/Ivan-Kats/auth-service/internal/usecase/deps"
 	"github.com/google/uuid"
 )
 
